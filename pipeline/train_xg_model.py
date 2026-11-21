@@ -1,6 +1,6 @@
 """
-Trains one xG model on shot distance/angle using every shot across BOTH
-datasets pooled together (more training data = a steadier model), then
+Trains one xG model on shot distance/angle using every non-penalty shot
+across ALL datasets pooled together (more training data = a steadier model), then
 writes a shots file per dataset with each shot's modeled xG plus club/team
 tags so the site can filter by club.
 

@@ -79,7 +79,7 @@ Push this repo to GitHub, import it on [Vercel](https://vercel.com), and it just
 
 ## Under the hood
 
-- **xG model** — logistic regression on shot distance + angle to goal, trained on every non-penalty shot pooled across both datasets
+- **xG model** — logistic regression on shot distance + angle to goal, trained on every non-penalty shot pooled across all five datasets
 - **Pass network** — average touch position per player, edges weighted by completed passes, capped to a club's busiest 16 players so the diagram stays legible
 - **Value score** — xG per 90 minutes ÷ market value, normalized 0–100 within the dataset. Market values are a sample CSV (`data/market_values.csv`) you can swap for real figures
 
