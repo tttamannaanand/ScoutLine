@@ -9,7 +9,7 @@
 [![Data: StatsBomb](https://img.shields.io/badge/data-StatsBomb%20open--data-1DA462)](https://github.com/statsbomb/open-data)
 [![Deploy: Vercel](https://img.shields.io/badge/deploy-Vercel-000000?logo=vercel&logoColor=white)](https://vercel.com)
 
-[Live demo](#) · [Report a bug](../../issues) · [Methodology](site/about.html)
+[Live demo](https://scout-line.vercel.app) · [Report a bug](../../issues) · [Methodology](site/about.html)
 
 </div>
 
