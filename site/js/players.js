@@ -14,12 +14,17 @@ async function loadPlayers(datasetId) {
 
 function scoreClass(score) { return score >= 70 ? 'high' : 'mid'; }
 
+// Lower-case and drop accents, so "dzeko" finds "Edin Džeko" and "higuain" finds "Higuaín".
+function foldText(text) {
+  return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
 function render() {
-  const search = document.getElementById('search').value.trim().toLowerCase();
+  const search = foldText(document.getElementById('search').value.trim());
   const clubFilter = document.getElementById('club-filter').value;
 
   let rows = allPlayers.filter(p => {
-    const matchesSearch = !search || p.player.toLowerCase().includes(search);
+    const matchesSearch = !search || foldText(p.player).includes(search);
     const matchesClub = clubFilter === 'all' || p.team === clubFilter;
     return matchesSearch && matchesClub;
   });
